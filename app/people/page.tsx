@@ -41,7 +41,7 @@ const studentGroups: StudentGroup[] = [
     id: "masters-students",
     title: "Master’s students",
     role: "Master’s Student",
-    students: [{ name: "Ryan Nageer" }, { name: "Sriman Reddy Betha" }],
+    students: [{ name: "Ryan Nageer", photo: "/people/ryan-nageer.jpg" }, { name: "Sriman Reddy Betha" }],
   },
   {
     id: "undergraduate-students",
