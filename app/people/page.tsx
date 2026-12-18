@@ -58,7 +58,7 @@ const studentGroups: StudentGroup[] = [
     id: "visiting-students",
     title: "Visiting students",
     role: "Visiting Student",
-    students: [{ name: "Xin Gao" }],
+    students: [{ name: "Xin Gao", photo: "/people/xin-gao.jpg" }],
   },
 ];
 
