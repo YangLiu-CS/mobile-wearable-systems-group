@@ -51,7 +51,7 @@ const studentGroups: StudentGroup[] = [
       { name: "Filip Kaczmarczyk" },
       { name: "Juan Pablo Pastrana" },
       { name: "Katelyna Pastrana" },
-      { name: "Mohammad Rubayet Islam" },
+      { name: "Mohammad Rubayet Islam", photo: "/people/mohammad-rubayet-islam.jpg" },
     ],
   },
   {
