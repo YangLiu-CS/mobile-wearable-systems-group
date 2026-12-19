@@ -48,7 +48,7 @@ const studentGroups: StudentGroup[] = [
     title: "Undergraduate students",
     role: "Undergraduate Student",
     students: [
-      { name: "Filip Kaczmarczyk" },
+      { name: "Filip Kaczmarczyk", photo: "/people/filip-kaczmarczyk.jpg" },
       { name: "Juan Pablo Pastrana" },
       { name: "Katelyna Pastrana" },
       { name: "Mohammad Rubayet Islam", photo: "/people/mohammad-rubayet-islam.jpg" },
