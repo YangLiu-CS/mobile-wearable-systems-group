@@ -6,6 +6,7 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 type Student = {
   name: string;
+  institution?: string;
   photo?: string;
   website?: string;
   interests?: string;
@@ -58,7 +59,7 @@ const studentGroups: StudentGroup[] = [
     id: "visiting-students",
     title: "Visiting students",
     role: "Visiting Student",
-    students: [{ name: "Xin Gao", photo: "/people/xin-gao.jpg" }],
+    students: [{ name: "Xin Gao", institution: "Tokyo University of Science, Japan", photo: "/people/xin-gao.jpg" }],
   },
 ];
 
@@ -73,6 +74,7 @@ function StudentCard({ student, role }: { student: Student; role: string }) {
     <div className="student-details">
       <p>{role}</p>
       <h3>{student.name}</h3>
+      <span className="student-institution">{student.institution ?? "Florida State University"}</span>
       {student.interests && <span>{student.interests}</span>}
       {student.website && <b>Personal website ↗</b>}
     </div>

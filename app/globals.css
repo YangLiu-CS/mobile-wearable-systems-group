@@ -206,6 +206,8 @@ nav a:hover::after { transform: scaleX(1); }
 .student-card h3 { margin: 0 0 14px; font-size: 24px; font-weight: 550; letter-spacing: -.035em; }
 .student-card h3:last-child { margin-bottom: 0; }
 .student-card span { color: var(--muted); font-size: 14px; line-height: 1.5; }
+.student-institution { margin-bottom: 14px; }
+.student-institution:last-child { margin-bottom: 0; }
 .student-card b { padding-top: 22px; font: 600 14px var(--font-geist-mono); text-transform: uppercase; }
 .team-note { margin-top: 60px; padding-top: 34px; border-top: 1px solid var(--ink); display: grid; grid-template-columns: 180px 1fr; }
 .team-note > span { font: 600 10px var(--font-geist-mono); text-transform: uppercase; }
